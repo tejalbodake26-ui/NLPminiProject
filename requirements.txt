@@ -1,0 +1,6 @@
+streamlit
+nltk
+transformers
+torch
+scipy
+pandas
